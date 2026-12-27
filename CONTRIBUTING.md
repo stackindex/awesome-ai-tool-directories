@@ -1,0 +1,22 @@
+# Contributing to Awesome AI Tool Directories
+
+Include directories with a submission path specifically for AI tools or agents. Distinguish a product listing from an agency profile. Identify paid placements, required badges and any editorial form with unclear prices.
+
+## Check the evidence
+
+1. Open the official submission page. Check the current fee, sign-in step, review process and any badge requirement. Stop before paying or publishing.
+2. Inspect a listing while signed out. Check where the main link leads and whether it uses a redirect or a `nofollow`, `sponsored` or `ugc` attribute. A sample may come from a different plan.
+3. Link to the public example in the last column. If you can only confirm the destination through published terms, label the link as terms or a guide. Skip sites without public evidence of an outbound link.
+4. Use clean HTTPS links without tracking or referral codes. Avoid guarantees about indexing, traffic, rankings and domain authority.
+
+## Submit an update
+
+[Open an issue](https://github.com/stackindex/awesome-ai-tool-directories/issues/new) or edit [README.md](README.md). Include the official source, a public example or policy, the date you checked it and any connection you have to the directory. Keep email addresses, dashboard links, private submission receipts and unpublished product data out of public issues.
+
+For a new entry, search for the name and domain first. Add one row in alphabetical order within the closest section.
+
+```markdown
+| [Add AI Directory](https://www.addaidirectory.com/submit-ai-agent) | Email the editorial team a description, URL and square logo at least 200 pixels wide. Explain the task the agent completes. | [Website · nofollow](https://www.addaidirectory.com/agents/site-speaks) |
+```
+
+Run `python3 -I .github/scripts/check_directory.py` from the repository root to check table structure, alphabetical order, duplicate entries and section links. A maintainer reviews the evidence separately.
