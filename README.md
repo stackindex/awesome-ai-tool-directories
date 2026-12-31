@@ -24,6 +24,7 @@ Submission pages checked 27 December 2026 · [Suggest a correction](CONTRIBUTING
 ## Free tool submissions
 
 - [AI Tools Board](https://aitoolsboard.com/submit) - Choose Standard Review after adding a tool URL, description, category and pricing model. The public button goes through the directory. ([Redirect](https://aitoolsboard.com/tools/freemiumtools))
+- [Awesome AI Startups](https://github.com/nowork-studio/awesome-ai-startups/blob/main/contributing.md) - Open a GitHub pull request that adds one line to the end of the closest category, after starring the repository. Bootstrapped, pre-seed and angel-funded AI products only, linked directly to a live product. ([Website · nofollow](https://github.com/nowork-studio/awesome-ai-startups#ai-agents-assistants))
 - [Best of AI](https://bestofai.io/submit/) - Send the product name, website and short description. Reviewers check that the AI feature works and fits a category. ([Website](https://bestofai.io/tools/chatgpt/))
 - [Future Tools](https://futuretools.io/submit-a-tool) - Choose a use case and pricing model. The [FAQ](https://futuretools.io/faq) confirms that tool submissions are free. Selection is editorial. ([Redirect](https://futuretools.io/tools/ankon-ai-kos341))
 - [Stackari](https://stackari.com/submit-ai-tool) - Submit the feature list, description and website for review. Explain which users the AI feature helps. ([Website](https://stackari.com/project/offer-bull))
